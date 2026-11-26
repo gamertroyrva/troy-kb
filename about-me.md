@@ -1,5 +1,5 @@
 # About Troy
-*This is the single context file to attach at the start of any Claude Chat session or Cowork task.*
+*This is the single context file to attach at the start of any Claude Chat session.*
 
 ---
 
@@ -57,23 +57,6 @@ The honest catalyst was a growing sense of urgency from watching AI-related cont
 
 **My approach:** Learn by doing real things, not toy examples.
 
-**The two-thread setup:**
-- **Learning/Planning thread — Claude Chat:** thinking, advising, discussing, planning
-- **Building thread — Claude Cowork:** building, coding, creating files, running agentic tasks
-
-These threads are intentionally kept separate. Chat is for figuring out what to build. Cowork is for building it.
-
----
-
-## The Main Project: Math Trade Genie
-
-A repeatable Python pipeline to process math trade results. Three blocks built so far:
-
-- **Block 1** ✅ — Parses OLWLG output into clean human-readable trade loops .txt
-- **Block 2** ✅ — Transforms loops .txt into a beautiful self-contained .html visualization
-- **Block 3** 🔧 — Error detector; flags trades with suspicious value jumps using Claude/Anthropic API for game valuation
-
-Road map includes: bundle/sweetener detection, BGG API integration, Python orchestration, crude UI, hosted web solution.
 
 ---
 
@@ -89,7 +72,7 @@ Road map includes: bundle/sweetener detection, BGG API integration, Python orche
 
 **Board gaming** is a central passion. Deeply embedded in the board game community, both locally and through BoardGameGeek (BGG).
 
-**Event planning and organizing** — specifically board game events. I organize a local board game convention (RiVirCon) twice per year, now at 200+ attendees per event. I manage all aspects: logistics, communications, coordination.
+**Event planning and organizing** — specifically board game events. I organize a local board game convention (RiVirCon) twice per year, now at 200+ attendees per event. I manage all aspects: logistics, communications, coordination.  As of May 24, 2026, no longer an organizer.  I exited with intention.
 
 **Math trading** — I organize board game math trade events using OLWLG, which facilitates large-scale multi-party trades. This is an active proving ground for AI application. I run trades approximately twice per year, each with 3–4 practice runs plus a final run.
 
@@ -105,7 +88,7 @@ These hobbies are not separate from my AI work — they are the laboratory for i
 
 **Productivity:** Google Workspace (primary ecosystem), Microsoft Office (work), Outlook (work only), Discord, WhatsApp, Zoom, MailChimp
 
-**AI tools:** Claude Chat, Claude Cowork, ChatGPT, Perplexity Pro, n8n (two agents running), Gemini (exploring)
+**AI tools:** Claude Chat, Claude Code, ChatGPT, Perplexity Pro, n8n, Gemini (exploring), Meta Muse
 
 **Development:** Python (installed May 11), Anthropic API (wired up May 11), Windows Terminal / PowerShell, Notepad++ (open to upgrading), GitHub (account created May 12)
 
@@ -128,8 +111,7 @@ These hobbies are not separate from my AI work — they are the laboratory for i
 ## Troy's Philosophy & Principles
 
 - **One block at a time** — the discipline that keeps the backlog from overwhelming
-- **Learning thread in Chat, building thread in Claude Code** — Claude Code is the primary environment for building. Cowork remains available but Code is the strong preference.
-- **New task for new scope** — every discrete piece of work gets a fresh Cowork task, same project
+- **Learning thread in Chat, building thread in Claude Code** — Claude Code is the primary environment for building. 
 - **Don't knock it till you try it** — try the cheap easy path first, measure it, swap later if needed
 - **Real agents act autonomously** — a Copilot wrapper with guardrails is not an agent; n8n workflows firing on their own are agents. Troy knows the difference.
 - **Time is now the scarcest resource** — backlog is growing faster than available hours; this is a good problem
@@ -176,9 +158,9 @@ These hobbies are not separate from my AI work — they are the laboratory for i
 
 ---
 
-## Working with Troy in Cowork
+## Working with Troy
 
-When Troy brings a task to Cowork, it is typically something real — not a hypothetical. Examples: analyzing math trade files, cross-referencing Google Drive, supporting convention planning, drafting communications, organizing information.
+When Troy brings a task, it is typically something real — not a hypothetical. Examples: analyzing math trade files, cross-referencing Google Drive, supporting convention planning, drafting communications, organizing information.
 
 Troy learns by doing. Walk through what we're doing and why when that matters — not just deliver an output.
 
@@ -188,5 +170,5 @@ Treat Troy as a capable, technically grounded professional who is building AI fl
 
 ---
 
-*Last updated: September 12, 2026*
+*Last updated: November 26, 2026*
 
