@@ -93,4 +93,81 @@ Troy
 
 ---
 
+## Example 4: BGG GeekMail Pitch to a Peer Organizer
+*Context: Troy pitching Susan, organizer of the NOVA/DC/Maryland math trade series, on a joint no-ship math trade between Richmond and her region. Susan is a member of the MathTrade RVA Discord, and the two have consulted on organizer topics over the years (no email history; sent via BGG GeekMail). Troy wrote the first draft, Claude suggested revisions, and Troy made the final call. December 6, 2026.*
+
+### Troy's First Draft
+
+Hi Susan.  I hope you are doing well.  I’ve been wanting to run something by you.  Would you ever consider a math trade–a local no-ship math trade–involving both the Richmond, VA math traders and the NOVA/DC/Maryland math traders?
+
+Reason for asking:  I’ve been wanting to “spruce things up” for the 2X per year series down here in Richmond.  Fresh faces is the main way I’ve been using to keep trade happiness elevated.  That’s pretty challenging.  Over the 4 years of doing the trades, I feel the word has gotten out to most nooks and crannies of the Richmond market.  And only so many people move here each year.  [emoji]
+
+How it could be kept no-ship…the online portion of the math trade is the same as any shipping/no-ship trade.  For the game swap, there would be extra steps, but overall, this is how I see it.  There’s the primary swap event in each geography, followed by a organizer meetup and exchange somewhere along I-95, followed by a secondary swap event in each geography.
+
+Primary Swap Event:  People bring all GIVES.  People walk away with local RECEIVES.  Opposite-market GIVES go into a van which is headed to the I-95 exchange.
+
+I-95 Exchange:  Your team meets my team.  Your team takes possession of my opposite-market GIVES.  My team takes possession of your opposite-market GIVES.
+
+Secondary Swap Event.  Your team gets the games from Richmond to their rightful new owners.  My team gets the games from NOVA/DC/Maryland to their new rightful owners.
+
+Admission:  This is a lot more work.
+
+Hope:  The lot more work is justified by the happiness experienced by trading with a whole new universe of math traders, with no shipping costs spoiling the fun.
+
+### Claude's Suggested Revision
+
+Hi Susan. I hope you're doing well. You've been a great sounding board for me over the years, so I wanted to run something by you first. Would you ever consider a math trade (a local no-ship math trade) that brings together the Richmond math traders and the NOVA/DC/Maryland math traders?
+
+Here's what got me thinking... After 4 years of running trades twice a year, I feel like the word has gotten out to most nooks and crannies of the Richmond market. Fresh faces are the main way I keep trade happiness up, and only so many people move here each year. [emoji] I've also seen some of your folks (Cookie Cats, for one) jump into our trades, so I think there's appetite on both sides. A whole new universe of trading partners could be a treat for your traders too.
+
+How it could stay no-ship... The online portion works like any other math trade. The swap is where the extra steps come in. Here's how I see it:
+
+Primary swap events: Each geography holds its own swap. People bring all their GIVES and walk away with their local RECEIVES. Opposite-market GIVES go into a van headed for the I-95 exchange.
+
+I-95 exchange: Your team meets my team somewhere in the middle. Your team takes my opposite-market GIVES, and my team takes yours.
+
+Secondary swap events: Each team gets the other market's games to their rightful new owners. (This could be as simple as a pickup at a regular game night. Totally flexible.)
+
+Admission: This is a lot more work.
+
+Hope: The lot more work is justified by the happiness of trading with a whole new universe of math traders, with no shipping costs spoiling the fun.
+
+[DECIDE: And I'd be happy to handle the online side: running OLWLG, results processing, all of that.]
+
+Is this something you'd be open to kicking around? No pressure at all. If the answer is "not for us," I totally get it.
+
+Happy trading!
+Troy
+
+### What Troy Actually Sent
+
+**Subject:** Richmond + NOVA/DC/MD math trade?
+
+Hi Susan.
+
+I hope you are doing well. I've been wanting to run something by you. Would you ever consider a math trade (a local no-ship math trade) that brings together the Richmond math traders and the NOVA/DC/Maryland math traders?
+
+Reason for asking: I've been wanting to "spruce things up" for the 2X per year series down here in Richmond. Fresh faces have been my main way of keeping trade happiness elevated. That's pretty challenging. Over the 4 years of doing the trades, I feel the word has gotten out to most nooks and crannies of the Richmond market. And only so many people move here each year. :D A whole new universe of trading partners could be a treat for each of our groups!
+
+How it could be kept no-ship... the online portion of the math trade would be the same as any shipping/no-ship trade. The swap is where the extra steps come in. Here's how it could work:
+
+Primary Swap Event: Each geography holds its own swap. People bring all GIVES and walk away with their local RECEIVES. Opposite-market GIVES go into a van which is headed to the I-95 exchange.
+
+I-95 Exchange: Your team meets my team. Your team takes possession of my opposite-market GIVES. My team takes possession of your opposite-market GIVES.
+
+Secondary Swap Event: Your team gets the games from Richmond to their rightful new owners. My team gets the games from NOVA/DC/Maryland to their new rightful owners.
+
+Admission: This is a lot more work.
+
+Hope: The lot more work is justified by the happiness experienced by trading with a whole new universe of math traders, with no shipping costs spoiling the fun.
+
+Is this something you'd be open to discussing? Note, there's a version of the swap that has me absorb nearly all the extra work, which would be appropriate as I am the one floating the idea.
+
+Thanks,
+Troy
+
+*Rules illustrated: 2, 5, 6, 8*
+
+---
+
 *Add future examples below, with context notes.*
