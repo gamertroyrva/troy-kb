@@ -13,6 +13,8 @@
 6. **Don't withhold useful context to be coy — share it naturally.** If the dates matter, give them. The email is better for it.
 7. **Closings should reflect the specific relationship and moment.** Match the warmth and register to where the relationship actually is.
 8. **Troy's register is community, not corporate.** "Here's what I'm thinking..." is Troy. "That exercise is going to teach me things" is AI. When in doubt, go casual and direct over polished and declarative.
+9. **Don't manufacture praise.** Troy's compliments are earned by actually using the thing. If he hasn't used it enough to have an opinion, leave praise out rather than adding a line for balance.
+10. **When the relationship is the point, close by asking for the person, not the project.** "Wanna catch up one of these days?" beats offering more feedback or a call about the work.
 
 ---
 
@@ -167,6 +169,29 @@ Thanks,
 Troy
 
 *Rules illustrated: 2, 5, 6, 8*
+
+---
+
+## Example 5: Reconnecting Email to a Friend, with Website Feedback
+*Context: Troy emailing Michael Matherly, friend and AI co-conspirator, after a long quiet stretch. The feedback on Michael's website was real, but the main goal was showing he's still here and still cares. Troy dictated it, Claude cleaned it up, and Troy made the final edits. December 27, 2026.*
+
+### What Troy Changed from Claude's Version
+
+- **Subject:** "Next Phase Compass: 2 quick things" became "Next Phase Compass (a quick review long overdue)"
+- **Opening:** "It's your co-conspirator here" became "Co-conspirator here"
+- **Praise:** Claude suggested adding a compliment. Troy declined: he hadn't used the site enough to have earned one.
+- **Closing:** Claude suggested offering more feedback or a call. Troy asked to catch up instead.
+- **Sign-off:** "Thanks," became "Thanks, Friend!"
+
+### What Troy Actually Sent (Closing)
+
+I have a huge bunch of PTO I just now sinking my teeth into. Wanna catch up one of these days? 😊
+
+Thanks, Friend!
+
+Troy
+
+*Rules illustrated: 2, 3, 7, 8, 9, 10*
 
 ---
 
