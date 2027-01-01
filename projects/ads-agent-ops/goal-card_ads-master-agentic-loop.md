@@ -161,9 +161,9 @@ Four conditions stop a rung, not three. Three are computed fresh for each invoca
 Caps apply cumulatively across the rung's full per-row loop, not per row. N and its caps are set fresh at the start of each invocation, based on the time available that sitting — no fixed row-count schedule. History (past rung sizes, caps, and actuals) lives in Troy's own tracking spreadsheet, not here.
 
 **MODEL** *(set via subagent definitions in `.claude/agents/`, not inline in the `/goal` text)*
-- **worker** — Sonnet 5, Medium
-- **qa** — Sonnet 5, Low
-- **business-analyst** — Opus 5, High
+- **worker** — Newest Sonnet, Medium
+- **qa** — Newest Sonnet, Low
+- **business-analyst** — Newest Opus, High
 
 ---
 
@@ -172,7 +172,7 @@ Caps apply cumulatively across the rung's full per-row loop, not per row. N and 
 Paste this in Claude Code, from a **fresh session** (not a continuation of any prior conversation — cached subagent definitions from an earlier session will not see today's `.claude/agents/*.md` edits):
 
 ```
-/goal Using docs/ADS_RowBuilder_Operating_Guide.md (v3.4) and docs/data-dictionary.xlsx
+/goal Using docs/ADS_RowBuilder_Operating_Guide.md and docs/data-dictionary.xlsx
 (including the Slug_Rules_Examples tab) as the authoritative references, populate
 the next [N] currently-unstarted rows in data/ads_master.xlsx.
 
